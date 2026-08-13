@@ -1,0 +1,74 @@
+[
+ {
+  "id": "R01",
+  "text": "No diving within 18 hours of a departure flight",
+  "hard": true,
+  "message": "Diving needs an 18-hour gap before you fly."
+ },
+ {
+  "id": "R02",
+  "text": "Boat clusters are indivisible",
+  "hard": true,
+  "message": "The boat out, the island and the boat back move together."
+ },
+ {
+  "id": "R03",
+  "text": "Baratang convoy departs Port Blair at 04:00 and needs a Port Blair night before it",
+  "hard": true,
+  "message": "The Baratang convoy leaves Port Blair at 04:00, so it needs a Port Blair night before it."
+ },
+ {
+  "id": "R04",
+  "text": "Parrot Island is overnight only",
+  "hard": true,
+  "message": "Parrot Island is an overnight stay. It is not part of the Baratang day trip."
+ },
+ {
+  "id": "R05",
+  "text": "Mount Harriet and Chidiya Tapu cannot share a day",
+  "hard": true,
+  "message": "Mount Harriet and Chidiya Tapu are opposite directions out of Port Blair."
+ },
+ {
+  "id": "R06",
+  "text": "Natural Bridge is walkable only at low tide",
+  "hard": true,
+  "message": "Natural Bridge is only walkable at low tide."
+ },
+ {
+  "id": "R07",
+  "text": "Jolly Buoy and Red Skin alternate seasons",
+  "hard": true,
+  "message": "Only one of Jolly Buoy and Red Skin is open at a time."
+ },
+ {
+  "id": "R08",
+  "text": "Elephant Beach boats suspend in peak monsoon",
+  "hard": true,
+  "message": "Elephant Beach boats do not run in peak monsoon."
+ },
+ {
+  "id": "R09",
+  "text": "A dive day needs at least two nights on Swaraj Dweep",
+  "hard": true,
+  "message": "A dive day needs at least two nights on Swaraj Dweep."
+ },
+ {
+  "id": "R10",
+  "text": "Return ferry must dock 3 hours before the departure flight",
+  "hard": true,
+  "message": "The return ferry has to dock three hours before your flight."
+ },
+ {
+  "id": "R11",
+  "text": "Activities enforce their minimum age",
+  "hard": true,
+  "message": "This activity has a minimum age."
+ },
+ {
+  "id": "R12",
+  "text": "Activities run only in the islands they operate in",
+  "hard": true,
+  "message": "This activity does not operate on that island."
+ }
+]

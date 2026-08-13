@@ -1,0 +1,84 @@
+{
+ "note": "Per vehicle per day. REPLACE WITH THE ATP CAB RATE MASTER SHEET BEFORE QUOTING.",
+ "dataStatus": "indicative",
+ "zones": {
+  "PB-Z1": {
+   "label": "Port Blair city",
+   "half": 1400,
+   "full": 2400
+  },
+  "PB-Z2": {
+   "label": "Chidiya Tapu",
+   "half": 2200,
+   "full": 2600
+  },
+  "PB-Z3": {
+   "label": "Mount Harriet",
+   "half": 3200,
+   "full": 3600
+  },
+  "PB-Z4": {
+   "label": "Wandoor / Marine Park",
+   "half": 2800,
+   "full": 3200
+  },
+  "PB-Z5": {
+   "label": "Baratang (convoy)",
+   "half": 7200,
+   "full": 7200
+  },
+  "PB-BOAT": {
+   "label": "Ross & North Bay jetty",
+   "half": 900,
+   "full": 1400
+  },
+  "HL-Z1": {
+   "label": "Swaraj Dweep",
+   "half": 1800,
+   "full": 2400
+  },
+  "HL-BOAT": {
+   "label": "Havelock jetty",
+   "half": 900,
+   "full": 1400
+  },
+  "NL-Z1": {
+   "label": "Shaheed Dweep",
+   "half": 1600,
+   "full": 2600
+  },
+  "DG-Z1": {
+   "label": "Diglipur",
+   "half": 3400,
+   "full": 5200
+  },
+  "RG-Z1": {
+   "label": "Rangat",
+   "half": 2600,
+   "full": 4200
+  },
+  "LI-Z1": {
+   "label": "Long Island",
+   "half": 1400,
+   "full": 2200
+  },
+  "LA-Z1": {
+   "label": "Little Andaman",
+   "half": 1800,
+   "full": 2800
+  }
+ },
+ "transfers": {
+  "PB_airport": 900,
+  "PB_jetty": 700,
+  "HL_jetty": 900,
+  "NL_jetty": 800
+ },
+ "vehicleClasses": {
+  "sedan": 1.0,
+  "suv": 1.28,
+  "innova": 1.52,
+  "traveller": 2.08
+ },
+ "managementPct": 7
+}

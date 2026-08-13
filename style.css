@@ -1,0 +1,65 @@
+/* ATP — design system
+   Chart-paper ground, marine ink, monospace for every figure. */
+
+:root{
+  --paper:#E8EEEC; --card:#FFFFFF;
+  --ink:#0C2126; --ink2:#5A7378; --ink3:#8CA3A6;
+  --marine:#0A6C63; --marine-soft:#DCEBE7;
+  --signal:#A45A0B; --signal-soft:#F7EAD8;
+  --stop:#96271F; --rule:#CBD8D6; --rule-soft:#E3EBE9;
+  --mono: ui-monospace, SFMono-Regular, Menlo, "Liberation Mono", monospace;
+}
+
+*{ box-sizing:border-box }
+html, body, #root{ height:100% }
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  -webkit-font-smoothing:antialiased;
+  font-feature-settings:"cv11","ss01";
+}
+button{ cursor:pointer; font:inherit }
+h1,h2,h3,h4{ letter-spacing:-.018em }
+
+/* Every figure is monospaced and tabular — numbers are claims we stand behind */
+.mn, [data-num]{ font-family:var(--mono); font-variant-numeric:tabular-nums }
+
+.app-main{
+  max-width:1240px; margin:0 auto; padding:18px;
+  display:grid; grid-template-columns:1fr 372px; gap:20px;
+}
+.sidebar{}
+
+@media (max-width:900px){
+  .app-main{ grid-template-columns:1fr; padding:14px }
+  .sidebar{ display:none }
+}
+
+input, select, textarea, button{ font:inherit }
+input[type="date"], input[type="number"], input[type="text"], select, textarea{
+  width:100%; padding:9px 11px; border-radius:9px;
+  border:1px solid var(--rule); background:var(--card); color:var(--ink);
+}
+input:focus, select:focus, textarea:focus{
+  outline:none; border-color:var(--marine);
+  box-shadow:0 0 0 3px rgba(10,108,99,.14);
+}
+:focus-visible{ outline:2px solid var(--marine); outline-offset:2px }
+
+/* Designed fallback where a photograph has not been shot yet.
+   A typographic card reads as intentional; a grey placeholder box reads as unfinished. */
+.photo-pending{
+  position:relative; display:flex; align-items:flex-end;
+  min-height:150px; border-radius:11px; overflow:hidden;
+  background:
+    linear-gradient(180deg, rgba(12,33,38,0) 42%, rgba(12,33,38,.72) 100%),
+    repeating-linear-gradient(135deg, #0F3A3C 0 12px, #10403F 12px 24px);
+  color:#fff; padding:13px 14px;
+}
+.photo-pending .pp-name{ font-size:14px; font-weight:600; line-height:1.25 }
+.photo-pending .pp-tag{
+  font-family:var(--mono); font-size:9px; letter-spacing:.15em;
+  text-transform:uppercase; opacity:.62; margin-top:4px;
+}
+
+@media (prefers-reduced-motion:reduce){ *{ animation:none!important; transition:none!important } }
